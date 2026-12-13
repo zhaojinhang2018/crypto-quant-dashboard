@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-12 06:42:52",
-  "latest_date": "2026-12-12",
+  "updated_at": "2026-12-13 05:21:17",
+  "latest_date": "2026-12-13",
   "weights": {
     "rate_exp": 14.0,
     "cpi": 8.0,
@@ -25,7 +25,7 @@
   "data_freshness": [
     {
       "source": "加密货币行情 (BTC/ETH/SOL)",
-      "latest_date": "2026-12-12",
+      "latest_date": "2026-12-13",
       "note": "Yahoo Finance 7x24"
     },
     {
@@ -60,10 +60,10 @@
     }
   ],
   "latest": {
-    "date": "2026-12-12",
-    "btc": 47535.6602,
-    "eth": 1460.58,
-    "sol": 57.84,
+    "date": "2026-12-13",
+    "btc": 48391.6289,
+    "eth": 1485.2,
+    "sol": 58.32,
     "total": 26.0,
     "slow": 9.16,
     "fast": 16.88,
@@ -96,10 +96,10 @@
       "cs_above20": "0/5",
       "avg_y_chg_bp": 4.0,
       "nl_chg_b": 31.0,
-      "btc_20d": 54362.3,
-      "btc_bmsb_lo": 68406.19,
-      "btc_bmsb_hi": 71738.14,
-      "btc_200d": 69980.07
+      "btc_20d": 53693.52,
+      "btc_bmsb_lo": 68484.01,
+      "btc_bmsb_hi": 71780.94,
+      "btc_200d": 69839.88
     }
   },
   "assets_matrix": [
@@ -107,46 +107,46 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "last_date": "2026-12-12",
-      "price": 47535.66,
-      "chg_1d": 1.41,
-      "chg_5d": 2.43,
-      "vs_20d": -12.56,
-      "vs_50d": -27.62,
-      "vs_200d": -32.07,
+      "last_date": "2026-12-13",
+      "price": 48391.63,
+      "chg_1d": 3.11,
+      "chg_5d": 2.08,
+      "vs_20d": -9.87,
+      "vs_50d": -25.56,
+      "vs_200d": -30.71,
       "bmsb_pos": "下方",
-      "sma20": 54362.3,
-      "sma200": 69980.07
+      "sma20": 53693.52,
+      "sma200": 69839.88
     },
     {
       "symbol": "ETH-USD",
       "name": "Ethereum",
       "group": "crypto",
-      "last_date": "2026-12-12",
-      "price": 1460.58,
-      "chg_1d": 0.86,
-      "chg_5d": 2.05,
-      "vs_20d": -7.23,
-      "vs_50d": -22.83,
-      "vs_200d": -29.16,
+      "last_date": "2026-12-13",
+      "price": 1485.2,
+      "chg_1d": 2.52,
+      "chg_5d": 2.99,
+      "vs_20d": -4.92,
+      "vs_50d": -20.76,
+      "vs_200d": -27.86,
       "bmsb_pos": "下方",
-      "sma20": 1574.46,
-      "sma200": 2061.79
+      "sma20": 1562.07,
+      "sma200": 2058.8
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "group": "crypto",
-      "last_date": "2026-12-12",
-      "price": 57.84,
-      "chg_1d": -0.07,
-      "chg_5d": -5.57,
-      "vs_20d": -12.59,
-      "vs_50d": -26.58,
-      "vs_200d": -32.86,
+      "last_date": "2026-12-13",
+      "price": 58.32,
+      "chg_1d": 1.83,
+      "chg_5d": -1.57,
+      "vs_20d": -11.0,
+      "vs_50d": -25.11,
+      "vs_200d": -32.2,
       "bmsb_pos": "下方",
-      "sma20": 66.17,
-      "sma200": 86.14
+      "sma20": 65.53,
+      "sma200": 86.01
     },
     {
       "symbol": "MSTR",
@@ -46066,10 +46066,10 @@
       }
     },
     {
-      "date": "2026-12-12",
-      "btc": 47535.6602,
-      "eth": 1460.58,
-      "sol": 57.84,
+      "date": "2026-12-11",
+      "btc": 46930.4453,
+      "eth": 1448.6273,
+      "sol": 57.2734,
       "total": 28.0,
       "slow": 11.16,
       "fast": 16.88,
@@ -46102,10 +46102,53 @@
         "cs_above20": "0/5",
         "avg_y_chg_bp": 4.0,
         "nl_chg_b": 31.0,
-        "btc_20d": 54362.3,
-        "btc_bmsb_lo": 68406.19,
-        "btc_bmsb_hi": 71738.14,
-        "btc_200d": 69980.07
+        "btc_20d": 54332.04,
+        "btc_bmsb_lo": 68351.17,
+        "btc_bmsb_hi": 71707.88,
+        "btc_200d": 69977.05
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "btc": 48391.6289,
+      "eth": 1485.2,
+      "sol": 58.32,
+      "total": 28.0,
+      "slow": 11.16,
+      "fast": 16.88,
+      "tech": 0.0,
+      "hyst_tier": 20,
+      "pos_cap": 20,
+      "breaker_a": true,
+      "breaker_b": true,
+      "breaker_c": true,
+      "detail": {
+        "rate_exp": 1.0,
+        "cpi": 2.62,
+        "fed": 4.0,
+        "hy_oas": 3.54,
+        "etf": 9.44,
+        "crypto_stocks": 0.0,
+        "us_tech": 3.0,
+        "net_liq": 2.41,
+        "yield_vel": 2.03,
+        "ma20": 0.0,
+        "bmsb": 0.0,
+        "ma200": 0.0
+      },
+      "raw": {
+        "cpi_3m_ann": 3.75,
+        "spread_2y_ff": 0.64,
+        "hy_oas": 3.76,
+        "etf_5d": 549.6,
+        "etf_10d": -1614.1,
+        "cs_above20": "0/5",
+        "avg_y_chg_bp": 4.0,
+        "nl_chg_b": 31.0,
+        "btc_20d": 53693.52,
+        "btc_bmsb_lo": 68484.01,
+        "btc_bmsb_hi": 71780.94,
+        "btc_200d": 69839.88
       }
     }
   ]
